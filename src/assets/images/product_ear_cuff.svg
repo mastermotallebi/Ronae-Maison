@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" fill="none">
+  <defs>
+    <radialGradient id="bg3" cx="50%" cy="45%" r="65%">
+      <stop offset="0%" stop-color="#F7F5F0" />
+      <stop offset="100%" stop-color="#E7E2D8" />
+    </radialGradient>
+    <linearGradient id="silver3" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#FFFFFF" />
+      <stop offset="45%" stop-color="#D1D5DB" />
+      <stop offset="80%" stop-color="#9CA3AF" />
+      <stop offset="100%" stop-color="#F3F4F6" />
+    </linearGradient>
+    <filter id="shadow3" x="-15%" y="-10%" width="130%" height="130%">
+      <feDropShadow dx="0" dy="8" stdDeviation="7" flood-color="#171615" flood-opacity="0.12" />
+    </filter>
+  </defs>
+  <rect width="400" height="400" fill="url(#bg3)" />
+  <ellipse cx="145" cy="272" rx="46" ry="12" fill="#D8D1C4" opacity="0.55" />
+  <ellipse cx="255" cy="272" rx="46" ry="12" fill="#D8D1C4" opacity="0.55" />
+  <g filter="url(#shadow3)">
+    <!-- Left sculpted ear cuff / geometric hoop -->
+    <path d="M168 158 C142 138 106 156 106 196 C106 236 142 254 168 234" stroke="url(#silver3)" stroke-width="14" stroke-linecap="round" />
+    <path d="M166 160 C142 142 110 158 110 196 C110 234 142 250 166 232" stroke="#FFFFFF" stroke-width="2" stroke-linecap="round" opacity="0.7" />
+    <!-- Right geometric minimalist bar stud + cuff -->
+    <path d="M232 158 C258 138 294 156 294 196 C294 236 258 254 232 234" stroke="url(#silver3)" stroke-width="14" stroke-linecap="round" />
+    <rect x="242" y="182" width="12" height="36" rx="6" fill="url(#silver3)" stroke="#9CA3AF" stroke-width="1" />
+    <circle cx="248" cy="190" r="2.8" fill="#FFFFFF" />
+    <circle cx="152" cy="196" r="4.5" fill="url(#silver3)" stroke="#9CA3AF" stroke-width="1" />
+  </g>
+</svg>

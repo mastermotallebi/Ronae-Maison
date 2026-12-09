@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" fill="none">
+  <defs>
+    <radialGradient id="bg" cx="50%" cy="42%" r="65%">
+      <stop offset="0%" stop-color="#F7F5F0" />
+      <stop offset="100%" stop-color="#E7E2D8" />
+    </radialGradient>
+    <linearGradient id="silver" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#FFFFFF" />
+      <stop offset="35%" stop-color="#D1D5DB" />
+      <stop offset="70%" stop-color="#9CA3AF" />
+      <stop offset="100%" stop-color="#E5E7EB" />
+    </linearGradient>
+    <filter id="shadow" x="-15%" y="-10%" width="130%" height="130%">
+      <feDropShadow dx="0" dy="8" stdDeviation="8" flood-color="#171615" flood-opacity="0.12" />
+    </filter>
+  </defs>
+  <rect width="400" height="400" fill="url(#bg)" />
+  <ellipse cx="200" cy="306" rx="108" ry="14" fill="#D8D1C4" opacity="0.55" />
+  <g filter="url(#shadow)">
+    <!-- Outer flat herringbone chain -->
+    <path d="M108 72 C108 190 144 252 200 252 C256 252 292 190 292 72" stroke="url(#silver)" stroke-width="6.5" stroke-linecap="round" />
+    <path d="M111 72 C111 186 146 246 200 246 C254 246 289 186 289 72" stroke="#FFFFFF" stroke-width="1.2" opacity="0.7" />
+    <!-- Inner delicate chain with disc pendant -->
+    <path d="M132 72 C132 160 158 206 200 206 C242 206 268 160 268 72" stroke="url(#silver)" stroke-width="2.4" stroke-dasharray="3 1.5" stroke-linecap="round" />
+    <circle cx="200" cy="212" r="5" stroke="url(#silver)" stroke-width="2.2" fill="none" />
+    <circle cx="200" cy="230" r="14" fill="url(#silver)" stroke="#9CA3AF" stroke-width="1" />
+    <circle cx="200" cy="230" r="9.5" fill="none" stroke="#FFFFFF" stroke-width="0.9" opacity="0.75" />
+    <circle cx="200" cy="230" r="2.5" fill="#FFFFFF" opacity="0.9" />
+  </g>
+</svg>

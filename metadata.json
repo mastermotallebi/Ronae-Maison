@@ -1,0 +1,8 @@
+{
+  "name": "رون اِی مِیسون",
+  "description": "پیش‌نمایش فروشگاه اینترنتی رون اِی مِیسون— فروش آنلاین انواع زیورآلات نقره با عیار ۹۲۵",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}

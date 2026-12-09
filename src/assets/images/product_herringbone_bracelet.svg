@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" fill="none">
+  <defs>
+    <radialGradient id="bg2" cx="50%" cy="45%" r="65%">
+      <stop offset="0%" stop-color="#F7F5F0" />
+      <stop offset="100%" stop-color="#E7E2D8" />
+    </radialGradient>
+    <linearGradient id="silver2" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#FFFFFF" />
+      <stop offset="40%" stop-color="#CBD5E1" />
+      <stop offset="75%" stop-color="#94A3B8" />
+      <stop offset="100%" stop-color="#F1F5F9" />
+    </linearGradient>
+    <filter id="shadow2" x="-15%" y="-10%" width="130%" height="130%">
+      <feDropShadow dx="0" dy="8" stdDeviation="7" flood-color="#171615" flood-opacity="0.12" />
+    </filter>
+  </defs>
+  <rect width="400" height="400" fill="url(#bg2)" />
+  <ellipse cx="200" cy="276" rx="115" ry="20" fill="#D8D1C4" opacity="0.55" />
+  <g filter="url(#shadow2)">
+    <!-- Flat herringbone wrist bracelet ellipse -->
+    <ellipse cx="200" cy="200" rx="105" ry="62" stroke="url(#silver2)" stroke-width="10" />
+    <ellipse cx="200" cy="200" rx="105" ry="62" stroke="#FFFFFF" stroke-width="1.5" opacity="0.65" />
+    <!-- Diagonal texture hints for herringbone weave -->
+    <path d="M108 175 L118 182 M130 154 L140 161 M162 141 L170 148 M200 138 L206 144 M238 142 L244 149 M270 155 L276 163" stroke="#9CA3AF" stroke-width="1.4" stroke-linecap="round" />
+    <!-- Clasp detail -->
+    <rect x="184" y="254" width="32" height="14" rx="7" fill="url(#silver2)" stroke="#94A3B8" stroke-width="1.2" />
+    <circle cx="177" cy="261" r="5" stroke="url(#silver2)" stroke-width="2.5" fill="none" />
+    <circle cx="223" cy="261" r="5" stroke="url(#silver2)" stroke-width="2.5" fill="none" />
+  </g>
+</svg>

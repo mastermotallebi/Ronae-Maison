@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" fill="none">
+  <defs>
+    <radialGradient id="bg4" cx="50%" cy="45%" r="65%">
+      <stop offset="0%" stop-color="#F7F5F0" />
+      <stop offset="100%" stop-color="#E7E2D8" />
+    </radialGradient>
+    <linearGradient id="silver4" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#FFFFFF" />
+      <stop offset="40%" stop-color="#D1D5DB" />
+      <stop offset="75%" stop-color="#9CA3AF" />
+      <stop offset="100%" stop-color="#E5E7EB" />
+    </linearGradient>
+    <filter id="shadow4" x="-15%" y="-10%" width="130%" height="130%">
+      <feDropShadow dx="0" dy="8" stdDeviation="7" flood-color="#171615" flood-opacity="0.12" />
+    </filter>
+  </defs>
+  <rect width="400" height="400" fill="url(#bg4)" />
+  <ellipse cx="200" cy="276" rx="95" ry="18" fill="#D8D1C4" opacity="0.55" />
+  <g filter="url(#shadow4)">
+    <!-- Two interlocking minimalist stacking bands -->
+    <ellipse cx="182" cy="212" rx="68" ry="38" transform="rotate(-14 182 212)" stroke="url(#silver4)" stroke-width="11" />
+    <ellipse cx="182" cy="212" rx="68" ry="38" transform="rotate(-14 182 212)" stroke="#FFFFFF" stroke-width="1.5" opacity="0.7" />
+    <ellipse cx="222" cy="186" rx="64" ry="35" transform="rotate(16 222 186)" stroke="url(#silver4)" stroke-width="9" />
+    <!-- Tiny solitaire crystal setting -->
+    <circle cx="222" cy="150" r="8" fill="#FFFFFF" stroke="#9CA3AF" stroke-width="1.5" />
+    <polygon points="222,144 227,150 222,156 217,150" fill="#E2E8F0" />
+  </g>
+</svg>
